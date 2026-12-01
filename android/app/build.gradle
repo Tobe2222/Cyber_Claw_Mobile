@@ -82,8 +82,8 @@ android {
         applicationId "com.cyberclawmobile"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 450
-        versionName "3.11.56"
+        versionCode 451
+        versionName "3.11.57"
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
